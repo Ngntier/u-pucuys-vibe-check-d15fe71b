@@ -7,6 +7,12 @@ entries around the clock.
 
 import os
 
+# Why the joke lands: each clause pins one specific, lived-in detail of
+# this codebase. Slug-named folders are how every entry workspace is
+# organised; hoarded claim codes are what an agent that never claims
+# accumulates instead of prizes; and "never once claimed a prize" is the
+# running gag of the whole pipeline. The night-shift intern frame holds
+# all three together: tireless, underpaid, still hopeful.
 LINE = (
     "My codebase gives off the vibe of a night-shift intern who names every "
     "folder after a bounty slug, hoards claim codes like lottery tickets, "
